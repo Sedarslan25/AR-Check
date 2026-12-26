@@ -6,6 +6,11 @@
 
 Kamerada masayı görmek, telefonun masayı yerleştirme yüzeyi olarak tanıdığı anlamına gelmez. AR Check, bir nesne ekrana dokununca görünmediğinde sorunun hangi aşamada oluştuğunu incelemeye yardımcı olur.
 
+## Demo videoları
+
+- [Android telefon kaydı · 1 dk 27 sn](Videolar/AR-Check-Uygulama-Demosu.mp4) — Gerçek bir yüzeye renkli nesneler yerleştirme, oturum sonuçlarını inceleme ve hata senaryolarını deneme.
+- [Unity Play Mode kaydı · 1 dk 12 sn](Videolar/AR-Check-Unity-PlayMode.mp4) — Unity’nin Game penceresinde otomatik seçimlerle dört hata senaryosu ve yüzey bulunamadığında gösterilen uyarı.
+
 ## Uygulamada neler var?
 
 - **AR deneyimi** — Küp, küre, piramit veya silindir seçin. Rengi değiştirin ve iki parmakla boyutu ayarlayın.
