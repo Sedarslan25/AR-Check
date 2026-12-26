@@ -8,10 +8,19 @@ Kamerada masayı görmek, telefonun masayı yerleştirme yüzeyi olarak tanıdı
 
 ## Demo videoları
 
-Bağlantılar doğrudan MP4 dosyalarına gider. Tarayıcınız videoyu indirirse dosyayı cihazınızın video oynatıcısında açabilirsiniz.
+### Android telefon kaydı · 1 dk 27 sn
 
-- [Android telefon kaydı · 1 dk 27 sn](https://raw.githubusercontent.com/Sedarslan25/AR-Check/main/Videolar/AR-Check-Uygulama-Demosu.mp4) — Gerçek bir yüzeye renkli nesneler yerleştirme, oturum sonuçlarını inceleme ve hata senaryolarını deneme.
-- [Unity Play Mode kaydı · 1 dk 12 sn](https://raw.githubusercontent.com/Sedarslan25/AR-Check/main/Videolar/AR-Check-Unity-PlayMode.mp4) — Unity’nin Game penceresinde otomatik seçimlerle dört hata senaryosu ve yüzey bulunamadığında gösterilen uyarı.
+Gerçek bir yüzeye renkli nesneler yerleştirme, oturum sonuçlarını inceleme ve hata senaryolarını deneme.
+
+https://github.com/user-attachments/assets/ae932c81-6003-448b-a283-8d3ad42903ba
+
+### Unity Play Mode · 1 dk 12 sn
+
+Unity’nin Game penceresinde dört hata senaryosu ve yüzey bulunamadığında gösterilen uyarı.
+
+https://github.com/user-attachments/assets/d8e63219-5c68-474d-8f6e-94c81e87df3e
+
+[Telefon kaydını indir](https://raw.githubusercontent.com/Sedarslan25/AR-Check/main/Videolar/AR-Check-Uygulama-Demosu.mp4) · [Unity kaydını indir](https://raw.githubusercontent.com/Sedarslan25/AR-Check/main/Videolar/AR-Check-Unity-PlayMode.mp4)
 
 ## Uygulamada neler var?
 
